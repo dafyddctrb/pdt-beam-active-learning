@@ -269,8 +269,8 @@ active-learning comparison.
 **This work**
 
 - Cotoarbă, D., Mavritsakis, A., Schweckendiek, T., Smith, I. F. C., Straub, D. Bayesian
-  data integration and model updating in probabilistic digital twins. *Manuscript in
-  preparation* (venue, year and DOI to be added). This tool reproduces its Section 5.
+  data integration and model updating in probabilistic digital twins. Preprint,
+  [arXiv:2611.31620](https://arxiv.org/abs/2611.31620). This tool reproduces its Section 5.
 - Cotoarbă, D., Straub, D., Smith, I. F. C. (2025). Probabilistic digital twins for
   geotechnical design and construction. *Data-Centric Engineering* 6, e30.
   doi:10.1017/dce.2025.10008.

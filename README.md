@@ -1,7 +1,8 @@
 # Probabilistic Digital Twin of a Deteriorating Cantilever Beam
 
 This repository accompanies the cantilever-beam case study (Section 5) in
-*Bayesian Data Integration and Model Updating in Probabilistic Digital Twins*.
+*Bayesian Data Integration and Model Updating in Probabilistic Digital Twins*
+([arXiv:2611.31620](https://arxiv.org/abs/2611.31620)).
 It uses synthetic deterioration and displacement measurements to compare sequential
 and batch Bayesian updating, each with either a physics-based model or a
 Gaussian-process (GP) surrogate refined through active learning. The four combinations are
@@ -84,8 +85,9 @@ configs/                             example configs
 ## Project Information
 - **Authors:** Dafydd Cotoarbă, Antonis Mavritsakis, Timo Schweckendiek, Ian F. C. Smith, Daniel Straub
 - **Organization:** ERA Group and TUM Georg Nemetschek Institute, TUM
-- **Publication:** Cotoarbă, D., Mavritsakis, A., Schweckendiek, T., Smith, I. F. C., & Straub, D. Bayesian Data
-  Integration and Model Updating in Probabilistic Digital Twins. Manuscript in preparation.
+- **Publication:** Cotoarbă, D., Mavritsakis, A., Schweckendiek, T., Smith, I. F. C., & Straub, D. (2026). Bayesian Data
+  Integration and Model Updating in Probabilistic Digital Twins. Preprint,
+  [arXiv:2611.31620](https://arxiv.org/abs/2611.31620).
 
 ---
 
@@ -94,12 +96,14 @@ If you find it useful for your research, please consider citing it:
 
 **BibTeX Entry:**
 ```bibtex
-@unpublished{cotoarba2026bayesian,
+@misc{cotoarba2026bayesian,
   author = {Cotoarb{\u{a}}, Dafydd and Mavritsakis, Antonis and Schweckendiek, Timo and
             Smith, Ian F. C. and Straub, Daniel},
   title  = {Bayesian Data Integration and Model Updating in Probabilistic Digital Twins},
-  note   = {Manuscript in preparation},
-  year   = {2026}
+  year   = {2026},
+  eprint = {2611.31620},
+  archivePrefix = {arXiv},
+  url    = {https://arxiv.org/abs/2611.31620}
 }
 ```
 
