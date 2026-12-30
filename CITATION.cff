@@ -23,6 +23,10 @@ preferred-citation:
       given-names: Ian F. C.
     - family-names: Straub
       given-names: Daniel
-  journal: "TODO"   # manuscript in preparation; add journal, year and doi once known
-  # year: 2026
-  # doi: "TODO"
+  year: 2026
+  url: "https://arxiv.org/abs/2611.31620"
+  identifiers:
+    - type: other
+      value: "arXiv:2611.31620"
+      description: "Preprint"
+  # add journal and doi once known
